@@ -325,6 +325,16 @@
       "title": "Iron Man PS5 Dev's Website Updated Before The Game Awards",
       "vk_id": "62",
       "tg_id": "54"
+    },
+    "ccd8781b31d230464409aefd": {
+      "url": "https://www.engadget.com/2326076/how-to-free-space-microsoft-onedrive-storage/",
+      "image_url": "https://www.engadget.com/img/gallery/how-to-free-up-space-in-your-microsoft-onedrive-storage/l-intro-1795193343.jpg",
+      "text": "Как освободить место в OneDrive: простые шаги\n\nЕсли в OneDrive заканчивается место, сначала найдите самые громоздкие файлы. В приложении Windows или на сайте откройте «Настройки» → «Управление хранилищем» и нажмите «Посмотреть большие файлы». Удалите ненужные, а затем очистите корзину. Чтобы не потерять важные данные, сделайте локальный резерв. Отключите резервирование папок, которые не нужны, и регулярно проверяйте сводку хранилища. Бесплатный тариф даёт 5 ГБ, но при больших объёмах стоит рассмотреть подписку Microsoft 365.",
+      "created_utc": "2026-11-29T13:31:01.959584+00:00",
+      "topic_key": "9a23d5a2cdb3af8a53a003e2",
+      "title": "How to free up space in your Microsoft OneDrive storage",
+      "vk_id": "63",
+      "tg_id": "55"
     }
   }
 }
