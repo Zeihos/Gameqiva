@@ -405,6 +405,16 @@
       "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
       "vk_id": "70",
       "tg_id": "62"
+    },
+    "bf8ca1f193d0a6c2772a2778": {
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+      "image_url": "https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC_DC_Gilad_Shainer_1.jpg",
+      "text": "NVIDIA’s Gilad Shainer: Network Turns Server Racks into One Computer\n\nAt GTC Washington, Gilad Shainer, NVIDIA’s senior vice‑president of networking, explained that the company’s five networks fuse servers, CPUs, GPUs, DPUs, NICs and switches into a single supercomputer.\nShainer highlighted a multi‑plane topology that cuts switch count while a new co‑packaged optical module, set to debut in March, can reduce power use by about 10 % and lower heat by 15 °C.\nLambda’s 10,000‑GPU factory already shows 10 % latency drop and higher reliability, prompting NVIDIA to consider a sixth network in the future.",
+      "created_utc": "2026-12-04T06:04:04.288838+00:00",
+      "topic_key": "d274c23f5cec9a226984b922",
+      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+      "vk_id": "71",
+      "tg_id": "63"
     }
   }
 }
