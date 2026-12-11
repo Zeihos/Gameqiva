@@ -565,6 +565,16 @@
       "title": "Salt and Sacrilege announced, coming to PS5 next year",
       "vk_id": "86",
       "tg_id": "78"
+    },
+    "cbf4abc2c7323a0b4a9ebc77": {
+      "url": "https://forums.unrealengine.com/t/metahuman-5-9-released/2880278",
+      "image_url": "https://d3kjluh73b9h9o.cloudfront.net/optimized/4X/a/e/3/ae37f2d30084deded48e3ab36c5f95f188b8d7d5_2_1024x128.jpeg",
+      "text": "MetaHuman 5.9: Полностью автоматизированный аниматор и улучшенная безмаркерная захватка\n\nMetaHuman 5.9 открывает полный контроль над аниматором: теперь каждый этап, от загрузки кадров до экспорта, можно запустить через AI‑агента или скрипт Python. Это позволяет обрабатывать все дубляжи одной командой и экономить время на очистке.\nПлагин Markerless Motion Capture стал точнее: новый алгоритм коррекции наклона камеры и скелет SMPL‑FN обеспечивают более реалистичную анимацию из обычного видео без костюмов. Кроме того, в MetaHuman для Maya добавлены улучшения в редакторе выражений и более гибкие панели.",
+      "created_utc": "2026-12-11T00:20:32.106852+00:00",
+      "topic_key": "4ff3de08eea8f966d540af27",
+      "title": "MetaHuman 5.9 Released!",
+      "vk_id": "87",
+      "tg_id": "79"
     }
   }
 }
