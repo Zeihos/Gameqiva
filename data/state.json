@@ -615,6 +615,16 @@
       "title": "PUBG Mobile Announces Exciting New Changes and 2027 Esports Season",
       "vk_id": "91",
       "tg_id": "83"
+    },
+    "4dbd18c09198191760061c0a": {
+      "url": "https://www.engadget.com/2339178/one-leftover-folder-hogging-gigabytes-windows-11-update/",
+      "image_url": "https://www.engadget.com/img/gallery/one-leftover-folder-could-be-hogging-gigabytes-after-a-windows-11-update/l-intro-1796741098.jpg",
+      "text": "Windows.old: скрытый гигабайтный мусор после обновления Windows 11\n\nПосле крупного обновления Windows 11 появляется папка Windows.old, в которой хранится старая версия ОС и, если пользователь выбрал «Ничего», личные файлы из папок Documents, Pictures и Desktop. Она может занимать несколько гигабайт.\nЕсли вы уверены, что не понадобится откат, папку можно удалить через «Параметры» → «Система» → «Хранилище» → «Очистка» и отметив \"Previous Windows installation(s)\". Удаление необратимо, но освобождает место.",
+      "created_utc": "2026-12-14T05:45:02.079052+00:00",
+      "topic_key": "b986eafd821de489ca160f42",
+      "title": "One leftover folder could be hogging gigabytes after a Windows 11 update",
+      "vk_id": "92",
+      "tg_id": "84"
     }
   }
 }
