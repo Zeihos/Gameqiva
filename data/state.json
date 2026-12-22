@@ -885,6 +885,16 @@
       "title": "Tagah Joins Avatar Legends: The Fighting Game on PS5",
       "vk_id": "118",
       "tg_id": "111"
+    },
+    "1ce35192d6ace6ceb008aef5": {
+      "url": "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited/",
+      "image_url": "https://www.engadget.com/img/gallery/apple-fixes-possible-security-flaws-in-the-latest-os-updates/l-intro-1797894469.jpg",
+      "text": "Apple releases iOS 27.3.1 to patch critical MobileBackup flaw\n\nApple released iOS 27.3.1 and iPadOS 27.3.1, fixing a MobileBackup flaw that could let attackers run arbitrary code through a malicious SQLite database. The update also patches two other bugs that could expose network traffic and reveal users’ IP addresses on macOS, tvOS, watchOS and visionOS. Users should install the new versions promptly.",
+      "created_utc": "2026-12-22T03:58:42.187849+00:00",
+      "topic_key": "343e610a0fb023dce0cec452",
+      "title": "Apple's latest OS updates fix security flaw that 'may have been exploited'",
+      "vk_id": "119",
+      "tg_id": "112"
     }
   }
 }
