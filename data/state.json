@@ -945,6 +945,16 @@
       "title": "Euro / American Truck Simulator Dev Shares New Update On Xbox Release",
       "vk_id": "124",
       "tg_id": "117"
+    },
+    "e6de5ca79221bd0703bde73b": {
+      "url": "https://godotengine.org/article/dev-snapshot-godot-4-9-dev-1/",
+      "image_url": "https://godotengine.org/storage/blog/covers/dev-snapshot-godot-4-9-dev-1.jpg",
+      "text": "Godot 4.9 dev 1: новый снимок с улучшениями рендеринга и UI\n\nВ этом снимке Godot 4.9 dev 1 по умолчанию включён отдельный поток рендеринга, позволяющий параллельно обрабатывать кадр и скрипты, что повышает производительность CPU‑зависимых проектов.\n\nТакже добавлены многонодовый 3‑D‑снэппинг, подсветка подстрок в поиске PopupMenu, возможность закреплять вкладки Script и Game в нижней строке, а также масштабируемый ползунок в AnimationPlayer. В релиз вошли 144 участника и 329 исправления, а сборка основана на коммите 1d0a6fe97.",
+      "created_utc": "2026-12-23T21:23:27.042797+00:00",
+      "topic_key": "2114c0117e4ef930becc7aee",
+      "title": "Dev snapshot: Godot 4.9 dev 1",
+      "vk_id": "125",
+      "tg_id": "118"
     }
   }
 }
