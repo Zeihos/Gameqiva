@@ -1105,6 +1105,17 @@
       "title": "Don't Expect A Metaphor: ReFantazio Follow Up Announcement Anytime Soon",
       "vk_id": "140",
       "tg_id": "133"
+    },
+    "e8d220530a5ac4c864552a20": {
+      "url": "https://www.engadget.com/2354318/important-chatgpt-security-settings-should-be-using/",
+      "image_url": "https://www.engadget.com/img/gallery/the-important-chatgpt-security-settings-you-should-be-using/l-intro-1797502304.jpg",
+      "text": "Как защитить свои данные в ChatGPT: ключевые настройки безопасности\n\nChatGPT собирает ваши разговоры, память и местоположение. Чтобы не хранить личную информацию, включите режим временного чата: он не сохраняет историю и отключает персонализацию. Отключите персонализированные объявления и доступ к точному местоположению, если не требуется. Управляйте сохранёнными воспоминаниями и отключайте улучшение модели, чтобы не делиться данными. Если хотите удалить историю, зайдите в Настройки → Управление данными и выберите «Удалить всё» или удалите отдельные чаты через три точки.",
+      "created_utc": "2026-12-27T20:45:22.813059+00:00",
+      "topic_key": "2d3738efcead5a15d820450c",
+      "title": "The important ChatGPT security settings you should be using",
+      "vk_id": "141",
+      "tg_id": null,
+      "last_tg_attempt_utc": "2026-12-27T20:45:24.483857+00:00"
     }
   }
 }
